@@ -59,3 +59,5 @@ ElastiCache is the best option for storing session state as it is scalable, high
 You need to configure a custom metric to handle application specific events and if you want to monitor at 10 second intervals, you need to use high-resolution metrics. Detailed monitoring reports metrics at 1 minute intervals.
 
 You can enable API caching to cache your endpoint's responses, this reduces the number of calls made to your endpoint and improves the latency of requests to your API.
+
+HTTP 429 = too many requests
